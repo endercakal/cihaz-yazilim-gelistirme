@@ -1527,7 +1527,7 @@ Cihazın güvenli çalışması için <span class="kod" style="font-family: Cons
 </p>
 </div><div class="soru" data-test="1">
 <h4><button type="button" class="cevap-btn" aria-expanded="false" title="Doğru cevabı ve varsa çözümü göster">Cevap</button>
-<span class="soru-no"></span>8 bitlik bir giriş portunda <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">Bit 0</span> kapı sensörünü, <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">Bit 2</span> ise yağ basınç anahtarını temsil etmektedir. <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">port_durumu</span> değişkeninde <strong>yalnızca Bit 2'nin değerini</strong> maskeleyip okumak için hangi işlem kullanılır?
+<span class="soru-no"></span> 8 bitlik bir giriş portunda <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">Bit 0</span> kapı sensörünü, <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">Bit 2</span> ise yağ basınç anahtarını temsil etmektedir. <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">port_durumu</span> değişkeninde <strong>yalnızca Bit 2'nin değerini</strong> maskeleyip okumak için hangi işlem kullanılır?
 </h4><div>
 <div class="secenekler dikey"><div class="secenek" data-harf="A"><p>
 <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">a) uint8_t yag = port_durumu | (1 &lt;&lt; 2);</span>
@@ -2047,7 +2047,7 @@ d) Belirsiz / hata üretir.
 </p><p class="cozum-p">
 <span class="cozum"><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;"><span style="color:#000000;"><strong>motor</strong></span></span> değişkeni kendi önceki <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;"><span style="color:#000000;"><strong>1</strong></span></span> değerini kullanarak kendini mühürlü tutar.</span>
 </p>
-</div><span id="_Toc249397798"></span><div class="soru" data-test="1">
+</div><span id="_Toc249397798"></span><div class="soru klasik">
 <h2><button type="button" class="cevap-btn" aria-expanded="false" title="Doğru cevabı ve varsa çözümü göster">Cevap</button>
 Güvenlik: Start ve Stop'a Aynı Anda Basılırsa?
 </h2><p>
@@ -2072,9 +2072,11 @@ Güvenlik: Start ve Stop'a Aynı Anda Basılırsa?
 <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">motor = HIGH; }</span>
 </p><p>
 <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;"><span style="color:#0070c0;"><strong>else</strong></span></span><span style="color:#0070c0;"><strong> </strong></span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;"><span style="color:#0070c0;"><strong>if</strong></span></span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;"> (stop == HIGH) { motor = LOW; }</span>
-</p><p>
-Kullanıcı <strong>hem Start hem de Stop butonuna aynı anda basarsa</strong> <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">(</span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">start = HIGH</span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">, </span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">stop = HIGH</span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">)</span> endüstriyel güvenlik açısından hangi kod doğrudur ve neden?
-</p><div>
+</p>
+</div><div class="soru" data-test="1">
+<h4><button type="button" class="cevap-btn" aria-expanded="false" title="Doğru cevabı ve varsa çözümü göster">Cevap</button>
+<span class="soru-no"></span>Kullanıcı <strong>hem Start hem de Stop butonuna aynı anda basarsa</strong> <span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">(</span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">start = HIGH</span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">, </span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">stop = HIGH</span><span class="kod" style="font-family: Consolas, 'Courier New', monospace; white-space: pre-wrap;">)</span> endüstriyel güvenlik açısından hangi kod doğrudur ve neden?
+</h4><div>
 <div class="secenekler dikey"><div class="secenek" data-harf="A" data-d="1"><p>
 <span>a) 1. Kod doğrudur; Stop önceliklidir ve motor durur (LOW).</span>
 </p></div><div class="secenek" data-harf="B"><p>
